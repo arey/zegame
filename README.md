@@ -9,6 +9,10 @@ NAINS - ZEGAME
                        Code by Antoine Rey
                    Music by Guy-Roger Duvert
 
+> **ZeGame is back!** [ZeGame Reborn](https://github.com/arey/zegame-reborn) runs on macOS, Windows, Linux and Android.
+> [Play it in your browser](https://arey.github.io/zegame-reborn/) or [download the latest release](https://github.com/arey/zegame-reborn/releases/latest).
+> This repository keeps the original version, from 1998 to 2001.
+
 Presentation
 ------------
 
