@@ -26,6 +26,9 @@
         //--- News ---
         preload('SelectNewsMenu', 'icon/news_s.gif')
         preload('UnselectNewsMenu', 'icon/news.gif')
+        //--- Play online ---
+        preload('SelectPlayMenu', 'icon/nains_s.gif')
+        preload('UnselectPlayMenu', 'icon/nains.gif')
         //--- Features ---
         preload('SelectFeaturesMenu', 'icon/computer_s.gif')
         preload('UnselectFeaturesMenu', 'icon/computer.gif')
@@ -105,6 +108,12 @@
                                           onmouseout="changeImage('imgA0','UnselectHomeMenu'); self.status=''; return true">
         <IMG alt="" border="0" height="16" width="16" name="imgA0" src="icon/home.gif"
              align="absmiddle"> Home</a></dt>
+    <!-- PLAY ONLINE (ZeGame Reborn) -->
+    <dt onClick="javascript:montre();"><a href="https://arey.github.io/zegame-reborn/" target="_top"
+                                          onmouseover="changeImage('imgA9','SelectPlayMenu'); self.status='Play ZeGame Reborn in your browser'; return true"
+                                          onmouseout="changeImage('imgA9','UnselectPlayMenu'); self.status=''; return true">
+        <IMG alt="" border="0" height="16" width="16" name="imgA9" src="icon/nains.gif"
+             align="absmiddle"> Play online</a></dt>
     <!-- NEWS -->
     <dt onClick="javascript:montre();"><a href="news.html" target="mainFrame"
                                           onclick="homeFrame.currentPage='news.html'; return true"
